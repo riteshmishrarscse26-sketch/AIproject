@@ -1,0 +1,50 @@
+# Multimodal Audio-Visual Configuration for NSG-VD Extension
+modality: "multimodal"
+experiment_name: "multimodal-nsg-fusion"
+
+dataset:
+  name: "FakeAVCeleb"
+  root_dir: "data/FakeAVCeleb"
+  video_feature_dir: "data/features/video"
+  audio_feature_dir: "data/features/audio"
+  batch_size: 16
+  num_workers: 2
+  train_ratio: 0.8
+  seed: 42
+  categories:
+    - "RealVideo-RealAudio"
+    - "FakeVideo-RealAudio"
+    - "RealVideo-FakeAudio"
+    - "FakeVideo-FakeAudio"
+
+temporal_alignment:
+  target_temporal_steps: 16
+  alignment_method: "adaptive_pool" # "adaptive_pool", "linear_interp", "chunk"
+
+fusion:
+  fusion_type: "cross_attention" # "concat", "cross_attention"
+  video_in_dim: 256
+  audio_in_dim: 256
+  joint_dim: 256
+  num_heads: 4
+  num_layers: 2
+  dropout: 0.1
+  use_gated_fusion: true
+
+mmd:
+  kernel: "multiscale_rbf"
+  sigmas: [0.1, 0.5, 1.0, 2.0, 5.0]
+  lambda_reg: 0.01
+
+desynchronization_test:
+  enabled: true
+  shift_seconds: [-1.0, -0.5, -0.2, 0.0, 0.2, 0.5, 1.0]
+
+training:
+  epochs: 50
+  lr: 0.0001
+  weight_decay: 0.00001
+  scheduler: "cosine"
+  log_interval: 10
+  save_dir: "experiments/cross_attention"
+  checkpoint_dir: "ckpts"

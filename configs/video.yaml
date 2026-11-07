@@ -1,0 +1,37 @@
+# Video Configuration for NSG-VD
+modality: "video"
+experiment_name: "video-baseline-dMMD"
+
+data:
+  generation_model: "SEINE" # SEINE, Pika, Sora, etc.
+  feature_dir: "data/features/video"
+  raw_video_dir: "data/FakeAVCeleb"
+  num_frames: 16
+  frame_size: [224, 224]
+  fps: 25
+  batch_size: 16
+  num_workers: 2
+  train_ratio: 0.8
+  seed: 42
+
+model:
+  type: "NSG-VD"
+  feature_dim: 256
+  hidden_dim: 128
+  diffusion_backbone: "stabilityai/stable-diffusion-2-1-base"
+  score_time_step: 100
+  temporal_pooling: "mean" # mean, max, attention
+
+mmd:
+  kernel: "multiscale_rbf"
+  sigmas: [0.1, 0.5, 1.0, 2.0, 5.0]
+  lambda_reg: 0.01
+
+training:
+  epochs: 50
+  lr: 0.0001
+  weight_decay: 0.00001
+  scheduler: "cosine"
+  log_interval: 10
+  save_dir: "experiments/video_only"
+  checkpoint_dir: "ckpts"

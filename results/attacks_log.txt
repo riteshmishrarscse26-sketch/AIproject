@@ -1,0 +1,23 @@
+[FakeAVCelebDataset] Split 'test': Loaded 15 verified audio-visual samples.
+Test samples: 15 (fake=12, real=3)
+WARNING: very small test set - treat results as illustrative only.
+clean: {'acc': 0.7333333333333333, 'fake_detect_rate': 0.75, 'auc': 0.6666666666666667} threshold: 0.5249
+random budget=0.01  {'acc': 0.7333333333333333, 'fake_detect_rate': 0.75, 'auc': 0.6666666666666667}
+random budget=0.03  {'acc': 0.7333333333333333, 'fake_detect_rate': 0.75, 'auc': 0.6666666666666667}
+random budget=0.1   {'acc': 0.7333333333333333, 'fake_detect_rate': 0.75, 'auc': 0.6388888888888891}
+random budget=0.3   {'acc': 0.6666666666666666, 'fake_detect_rate': 0.75, 'auc': 0.6944444444444444}
+audio  budget=0.01  {'acc': 0.4666666666666667, 'fake_detect_rate': 0.5, 'auc': 0.3888888888888889}
+audio  budget=0.03  {'acc': 0.13333333333333333, 'fake_detect_rate': 0.16666666666666666, 'auc': 0.05555555555555556}
+audio  budget=0.1   {'acc': 0.0, 'fake_detect_rate': 0.0, 'auc': 0.0}
+audio  budget=0.3   {'acc': 0.0, 'fake_detect_rate': 0.0, 'auc': 0.0}
+video  budget=0.01  {'acc': 0.5333333333333333, 'fake_detect_rate': 0.5833333333333334, 'auc': 0.4722222222222222}
+video  budget=0.03  {'acc': 0.3333333333333333, 'fake_detect_rate': 0.4166666666666667, 'auc': 0.16666666666666669}
+video  budget=0.1   {'acc': 0.0, 'fake_detect_rate': 0.0, 'auc': 0.0}
+video  budget=0.3   {'acc': 0.0, 'fake_detect_rate': 0.0, 'auc': 0.0}
+joint  budget=0.01  {'acc': 0.4, 'fake_detect_rate': 0.5, 'auc': 0.22222222222222227}
+joint  budget=0.03  {'acc': 0.06666666666666667, 'fake_detect_rate': 0.08333333333333333, 'auc': 0.0}
+joint  budget=0.1   {'acc': 0.0, 'fake_detect_rate': 0.0, 'auc': 0.0}
+joint  budget=0.3   {'acc': 0.0, 'fake_detect_rate': 0.0, 'auc': 0.0}
+transfer: {'cross_attention (source)': {'clean_acc': 0.7333333333333333, 'attacked_acc': 0.0}, 'concat (transfer)': {'clean_acc': 0.8, 'attacked_acc': 0.8}}
+defense: {'No defense': {'clean_acc': 0.7333333333333333, 'attacked_acc': 0.0}, 'Feature smoothing': {'clean_acc': 0.7333333333333333, 'attacked_acc': 0.0}}
+Saved results and figures to results/attacks

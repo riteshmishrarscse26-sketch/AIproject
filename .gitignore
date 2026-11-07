@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch checkpoints and weights
+ckpts/*.pth
+ckpts/*.pt
+ckpts/audio/*.pth
+ckpts/audio/*.pt
+*.ckpt
+
+# Datasets and extracted features
+data/raw/
+data/processed/
+data/features/
+data/FakeAVCeleb/
+*.npy
+*.npz
+*.h5
+
+# Experiment outputs and logs
+experiments/*/*.log
+results/figures/*.png
+results/figures/*.pdf
+.ipynb_checkpoints/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

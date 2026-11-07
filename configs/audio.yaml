@@ -1,0 +1,46 @@
+# Audio Configuration for Audio NSG
+modality: "audio"
+experiment_name: "audio-baseline-dMMD"
+
+audio_preprocessing:
+  sample_rate: 16000
+  n_mels: 80
+  n_fft: 1024
+  hop_length: 160
+  win_length: 1024
+  f_min: 0.0
+  f_max: 8000.0
+  target_length_sec: 4.0 # 4.0 seconds = 64,000 samples = 400 spectrogram frames
+
+data:
+  generation_model: "SV2TTS" # SV2TTS, Wav2Lip, etc.
+  feature_dir: "data/features/audio"
+  raw_audio_dir: "data/FakeAVCeleb"
+  batch_size: 16
+  num_workers: 2
+  train_ratio: 0.8
+  seed: 42
+
+model:
+  type: "Audio-NSG"
+  in_channels: 1
+  score_channels: 64
+  score_time_step: 100
+  feature_dim: 256
+  hidden_dim: 128
+  temporal_pooling: "mean"
+  checkpoint_path: "ckpts/audio/audio_diffusion_score.pth"
+
+mmd:
+  kernel: "multiscale_rbf"
+  sigmas: [0.1, 0.5, 1.0, 2.0, 5.0]
+  lambda_reg: 0.01
+
+training:
+  epochs: 50
+  lr: 0.0001
+  weight_decay: 0.00001
+  scheduler: "cosine"
+  log_interval: 10
+  save_dir: "experiments/audio_only"
+  checkpoint_dir: "ckpts/audio"

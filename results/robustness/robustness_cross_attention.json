@@ -1,0 +1,489 @@
+{
+  "threshold": 0.5248687267303467,
+  "fusion_type": "cross_attention",
+  "conditions": {
+    "clean@clean": {
+      "corruption": "clean",
+      "modality": "-",
+      "level": "clean",
+      "severity": 0,
+      "xlabel": "",
+      "n": 15,
+      "auc": 0.6666666666666666,
+      "accuracy": 0.7333333333333333,
+      "balanced_accuracy": 0.7083333333333333,
+      "tpr": 0.75,
+      "fpr": 0.33333333333333337,
+      "mean_score_real": 0.5291618506113688,
+      "mean_score_fake": 0.5379336873690287,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 0.3333333333333333,
+        "FakeVideo-RealAudio": 0.4,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "reencode_control@crf18": {
+      "corruption": "reencode_control",
+      "modality": "video",
+      "level": "crf18",
+      "severity": 1,
+      "xlabel": "control",
+      "n": 15,
+      "auc": 0.6388888888888888,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5467161734898885,
+      "mean_score_fake": 0.5494201978047689,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_h264_crf@28": {
+      "corruption": "video_h264_crf",
+      "modality": "video",
+      "level": "28",
+      "severity": 1,
+      "xlabel": "H.264 CRF (higher = worse)",
+      "n": 15,
+      "auc": 0.3611111111111111,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5609399080276489,
+      "mean_score_fake": 0.5581371684869131,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_h264_crf@35": {
+      "corruption": "video_h264_crf",
+      "modality": "video",
+      "level": "35",
+      "severity": 2,
+      "xlabel": "H.264 CRF (higher = worse)",
+      "n": 15,
+      "auc": 0.1388888888888889,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5484042565027872,
+      "mean_score_fake": 0.5443102717399597,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_h264_crf@42": {
+      "corruption": "video_h264_crf",
+      "modality": "video",
+      "level": "42",
+      "severity": 3,
+      "xlabel": "H.264 CRF (higher = worse)",
+      "n": 15,
+      "auc": 0.6944444444444444,
+      "accuracy": 0.8666666666666667,
+      "balanced_accuracy": 0.6666666666666666,
+      "tpr": 1.0,
+      "fpr": 0.6666666666666667,
+      "mean_score_real": 0.5287516911824545,
+      "mean_score_fake": 0.5322410265604655,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 0.6666666666666666,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_downscale@2": {
+      "corruption": "video_downscale",
+      "modality": "video",
+      "level": "2",
+      "severity": 1,
+      "xlabel": "downscale factor",
+      "n": 15,
+      "auc": 0.6388888888888888,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5482437610626221,
+      "mean_score_fake": 0.5500279068946838,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_downscale@4": {
+      "corruption": "video_downscale",
+      "modality": "video",
+      "level": "4",
+      "severity": 2,
+      "xlabel": "downscale factor",
+      "n": 15,
+      "auc": 0.3055555555555556,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5516508420308431,
+      "mean_score_fake": 0.5504875580469767,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_downscale@8": {
+      "corruption": "video_downscale",
+      "modality": "video",
+      "level": "8",
+      "severity": 3,
+      "xlabel": "downscale factor",
+      "n": 15,
+      "auc": 0.5833333333333334,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5430496136347452,
+      "mean_score_fake": 0.5446382264296213,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_blur@1": {
+      "corruption": "video_blur",
+      "modality": "video",
+      "level": "1",
+      "severity": 1,
+      "xlabel": "Gaussian blur sigma",
+      "n": 15,
+      "auc": 0.3055555555555556,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5403236548105875,
+      "mean_score_fake": 0.5368309915065765,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_blur@2": {
+      "corruption": "video_blur",
+      "modality": "video",
+      "level": "2",
+      "severity": 2,
+      "xlabel": "Gaussian blur sigma",
+      "n": 15,
+      "auc": 0.5,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5442769130071005,
+      "mean_score_fake": 0.54540154337883,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_blur@4": {
+      "corruption": "video_blur",
+      "modality": "video",
+      "level": "4",
+      "severity": 3,
+      "xlabel": "Gaussian blur sigma",
+      "n": 15,
+      "auc": 0.4722222222222222,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5467362006505331,
+      "mean_score_fake": 0.5455326934655508,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_noise@10": {
+      "corruption": "video_noise",
+      "modality": "video",
+      "level": "10",
+      "severity": 1,
+      "xlabel": "noise strength",
+      "n": 15,
+      "auc": 0.1388888888888889,
+      "accuracy": 0.7333333333333333,
+      "balanced_accuracy": 0.4583333333333333,
+      "tpr": 0.9166666666666666,
+      "fpr": 1.0,
+      "mean_score_real": 0.5356086492538452,
+      "mean_score_fake": 0.5305206080277761,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 0.6666666666666666
+      }
+    },
+    "video_noise@25": {
+      "corruption": "video_noise",
+      "modality": "video",
+      "level": "25",
+      "severity": 2,
+      "xlabel": "noise strength",
+      "n": 15,
+      "auc": 0.3611111111111111,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5547216733296713,
+      "mean_score_fake": 0.5517893334229788,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_noise@50": {
+      "corruption": "video_noise",
+      "modality": "video",
+      "level": "50",
+      "severity": 3,
+      "xlabel": "noise strength",
+      "n": 15,
+      "auc": 0.7777777777777778,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5542627175649008,
+      "mean_score_fake": 0.561833014090856,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "audio_mp3_kbps@32": {
+      "corruption": "audio_mp3_kbps",
+      "modality": "audio",
+      "level": "32",
+      "severity": 1,
+      "xlabel": "MP3 bitrate (kbps, lower = worse)",
+      "n": 15,
+      "auc": 0.7222222222222222,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5359462896982828,
+      "mean_score_fake": 0.5381823480129242,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "audio_mp3_kbps@16": {
+      "corruption": "audio_mp3_kbps",
+      "modality": "audio",
+      "level": "16",
+      "severity": 2,
+      "xlabel": "MP3 bitrate (kbps, lower = worse)",
+      "n": 15,
+      "auc": 0.6111111111111112,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5715300639470419,
+      "mean_score_fake": 0.571244498093923,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "audio_mp3_kbps@8": {
+      "corruption": "audio_mp3_kbps",
+      "modality": "audio",
+      "level": "8",
+      "severity": 3,
+      "xlabel": "MP3 bitrate (kbps, lower = worse)",
+      "n": 15,
+      "auc": 0.3333333333333333,
+      "accuracy": 0.26666666666666666,
+      "balanced_accuracy": 0.5416666666666666,
+      "tpr": 0.08333333333333333,
+      "fpr": 0.0,
+      "mean_score_real": 0.5220176776250204,
+      "mean_score_fake": 0.5209470391273499,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 0.0,
+        "FakeVideo-RealAudio": 0.2,
+        "RealVideo-FakeAudio": 0.0,
+        "FakeVideo-FakeAudio": 0.0
+      }
+    },
+    "audio_bandlimit_hz@8000": {
+      "corruption": "audio_bandlimit_hz",
+      "modality": "audio",
+      "level": "8000",
+      "severity": 1,
+      "xlabel": "sample rate (Hz, lower = worse)",
+      "n": 15,
+      "auc": 0.75,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5652060111363729,
+      "mean_score_fake": 0.5707208116849264,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "audio_bandlimit_hz@4000": {
+      "corruption": "audio_bandlimit_hz",
+      "modality": "audio",
+      "level": "4000",
+      "severity": 2,
+      "xlabel": "sample rate (Hz, lower = worse)",
+      "n": 15,
+      "auc": 0.16666666666666666,
+      "accuracy": 0.5333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "tpr": 0.6666666666666666,
+      "fpr": 1.0,
+      "mean_score_real": 0.5387680530548096,
+      "mean_score_fake": 0.529878040154775,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 0.25,
+        "FakeVideo-FakeAudio": 0.6666666666666666
+      }
+    },
+    "audio_bandlimit_hz@2000": {
+      "corruption": "audio_bandlimit_hz",
+      "modality": "audio",
+      "level": "2000",
+      "severity": 3,
+      "xlabel": "sample rate (Hz, lower = worse)",
+      "n": 15,
+      "auc": 0.6388888888888888,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5490402380625407,
+      "mean_score_fake": 0.5507181088129679,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "audio_noise_snr@20": {
+      "corruption": "audio_noise_snr",
+      "modality": "audio",
+      "level": "20",
+      "severity": 1,
+      "xlabel": "SNR (dB, lower = worse)",
+      "n": 15,
+      "auc": 0.3888888888888889,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5707570314407349,
+      "mean_score_fake": 0.5688576896985372,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "audio_noise_snr@10": {
+      "corruption": "audio_noise_snr",
+      "modality": "audio",
+      "level": "10",
+      "severity": 2,
+      "xlabel": "SNR (dB, lower = worse)",
+      "n": 15,
+      "auc": 0.5277777777777778,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5632215340932211,
+      "mean_score_fake": 0.5629557470480601,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "audio_noise_snr@0": {
+      "corruption": "audio_noise_snr",
+      "modality": "audio",
+      "level": "0",
+      "severity": 3,
+      "xlabel": "SNR (dB, lower = worse)",
+      "n": 15,
+      "auc": 0.05555555555555555,
+      "accuracy": 0.13333333333333333,
+      "balanced_accuracy": 0.20833333333333331,
+      "tpr": 0.08333333333333333,
+      "fpr": 0.6666666666666667,
+      "mean_score_real": 0.5274808804194132,
+      "mean_score_fake": 0.5186259150505066,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 0.6666666666666666,
+        "FakeVideo-RealAudio": 0.2,
+        "RealVideo-FakeAudio": 0.0,
+        "FakeVideo-FakeAudio": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+    "overall": {
+        "auroc": 0.6666666666666667,
+        "eer": 0.29166666666666663,
+        "accuracy": 0.7333333333333333,
+        "f1": 0.8181818181818182,
+        "precision": 0.9,
+        "recall": 0.75,
+        "threshold": 0.5248687267303467,
+        "confusion_matrix": [
+            [
+                2,
+                1
+            ],
+            [
+                3,
+                9
+            ]
+        ]
+    },
+    "category_breakdown": {
+        "RealVideo-RealAudio": {
+            "mean_score": 0.5291618506113688,
+            "std_score": 0.015971185561854777,
+            "detection_rate": 0.3333333333333333,
+            "count": 3
+        },
+        "FakeVideo-RealAudio": {
+            "mean_score": 0.5226585626602173,
+            "std_score": 0.02973644104726545,
+            "detection_rate": 0.4,
+            "count": 5
+        },
+        "RealVideo-FakeAudio": {
+            "mean_score": 0.5492518842220306,
+            "std_score": 0.014709439771873705,
+            "detection_rate": 1.0,
+            "count": 4
+        },
+        "FakeVideo-FakeAudio": {
+            "mean_score": 0.5483012994130453,
+            "std_score": 0.011738253520189049,
+            "detection_rate": 1.0,
+            "count": 3
+        }
+    },
+    "fusion_type": "cross_attention",
+    "seed": 42,
+    "desynchronization_analysis": {
+        "shift_-4": {
+            "shift_steps": -4,
+            "mean_anomaly_score": 0.5641019980112711,
+            "accuracy": 0.7333333333333333,
+            "f1": 0.8461538461538461
+        },
+        "shift_-2": {
+            "shift_steps": -2,
+            "mean_anomaly_score": 0.5565589507420857,
+            "accuracy": 0.7333333333333333,
+            "f1": 0.8461538461538461
+        },
+        "shift_-1": {
+            "shift_steps": -1,
+            "mean_anomaly_score": 0.5498605887095134,
+            "accuracy": 0.7333333333333333,
+            "f1": 0.8461538461538461
+        },
+        "shift_0": {
+            "shift_steps": 0,
+            "mean_anomaly_score": 0.5361793200174968,
+            "accuracy": 0.7333333333333333,
+            "f1": 0.8181818181818182
+        },
+        "shift_1": {
+            "shift_steps": 1,
+            "mean_anomaly_score": 0.5514217376708984,
+            "accuracy": 0.7333333333333333,
+            "f1": 0.8461538461538461
+        },
+        "shift_2": {
+            "shift_steps": 2,
+            "mean_anomaly_score": 0.5582355737686158,
+            "accuracy": 0.7333333333333333,
+            "f1": 0.8461538461538461
+        },
+        "shift_4": {
+            "shift_steps": 4,
+            "mean_anomaly_score": 0.5644494771957398,
+            "accuracy": 0.7333333333333333,
+            "f1": 0.8461538461538461
+        }
+    }
+}

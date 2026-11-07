@@ -1,0 +1,16 @@
+sample_id,subject_id,category,binary_label,video_path,rel_path
+RealVideo-RealAudio_Caucasian (European)_men_id00005_00004,id00005,RealVideo-RealAudio,0,data/FakeAVCeleb/RealVideo-RealAudio/Caucasian (European)/men/id00005/00004.mp4,RealVideo-RealAudio/Caucasian (European)/men/id00005/00004.mp4
+RealVideo-RealAudio_Caucasian (European)_men_id00005_00024,id00005,RealVideo-RealAudio,0,data/FakeAVCeleb/RealVideo-RealAudio/Caucasian (European)/men/id00005/00024.mp4,RealVideo-RealAudio/Caucasian (European)/men/id00005/00024.mp4
+RealVideo-RealAudio_Asian (South)_women_id00008_00007,id00008,RealVideo-RealAudio,0,data/FakeAVCeleb/RealVideo-RealAudio/Asian (South)/women/id00008/00007.mp4,RealVideo-RealAudio/Asian (South)/women/id00008/00007.mp4
+RealVideo-RealAudio_Asian (South)_men_id00013_00012,id00013,RealVideo-RealAudio,0,data/FakeAVCeleb/RealVideo-RealAudio/Asian (South)/men/id00013/00012.mp4,RealVideo-RealAudio/Asian (South)/men/id00013/00012.mp4
+FakeVideo-RealAudio_Caucasian (European)_men_id00005_00064,id00005,FakeVideo-RealAudio,1,data/FakeAVCeleb/FakeVideo-RealAudio/Caucasian (European)/men/id00005/00064.mp4,FakeVideo-RealAudio/Caucasian (European)/men/id00005/00064.mp4
+FakeVideo-RealAudio_Asian (South)_women_id00008_00067,id00008,FakeVideo-RealAudio,1,data/FakeAVCeleb/FakeVideo-RealAudio/Asian (South)/women/id00008/00067.mp4,FakeVideo-RealAudio/Asian (South)/women/id00008/00067.mp4
+FakeVideo-RealAudio_Asian (South)_men_id00013_00052,id00013,FakeVideo-RealAudio,1,data/FakeAVCeleb/FakeVideo-RealAudio/Asian (South)/men/id00013/00052.mp4,FakeVideo-RealAudio/Asian (South)/men/id00013/00052.mp4
+FakeVideo-RealAudio_Asian (South)_men_id00013_00072,id00013,FakeVideo-RealAudio,1,data/FakeAVCeleb/FakeVideo-RealAudio/Asian (South)/men/id00013/00072.mp4,FakeVideo-RealAudio/Asian (South)/men/id00013/00072.mp4
+RealVideo-FakeAudio_Caucasian (European)_men_id00005_00044,id00005,RealVideo-FakeAudio,1,data/FakeAVCeleb/RealVideo-FakeAudio/Caucasian (European)/men/id00005/00044.mp4,RealVideo-FakeAudio/Caucasian (European)/men/id00005/00044.mp4
+RealVideo-FakeAudio_Asian (South)_women_id00008_00027,id00008,RealVideo-FakeAudio,1,data/FakeAVCeleb/RealVideo-FakeAudio/Asian (South)/women/id00008/00027.mp4,RealVideo-FakeAudio/Asian (South)/women/id00008/00027.mp4
+RealVideo-FakeAudio_Asian (South)_women_id00008_00047,id00008,RealVideo-FakeAudio,1,data/FakeAVCeleb/RealVideo-FakeAudio/Asian (South)/women/id00008/00047.mp4,RealVideo-FakeAudio/Asian (South)/women/id00008/00047.mp4
+RealVideo-FakeAudio_Asian (South)_men_id00013_00032,id00013,RealVideo-FakeAudio,1,data/FakeAVCeleb/RealVideo-FakeAudio/Asian (South)/men/id00013/00032.mp4,RealVideo-FakeAudio/Asian (South)/men/id00013/00032.mp4
+FakeVideo-FakeAudio_Caucasian (European)_men_id00005_00084,id00005,FakeVideo-FakeAudio,1,data/FakeAVCeleb/FakeVideo-FakeAudio/Caucasian (European)/men/id00005/00084.mp4,FakeVideo-FakeAudio/Caucasian (European)/men/id00005/00084.mp4
+FakeVideo-FakeAudio_Asian (South)_women_id00008_00087,id00008,FakeVideo-FakeAudio,1,data/FakeAVCeleb/FakeVideo-FakeAudio/Asian (South)/women/id00008/00087.mp4,FakeVideo-FakeAudio/Asian (South)/women/id00008/00087.mp4
+FakeVideo-FakeAudio_Asian (South)_men_id00013_00092,id00013,FakeVideo-FakeAudio,1,data/FakeAVCeleb/FakeVideo-FakeAudio/Asian (South)/men/id00013/00092.mp4,FakeVideo-FakeAudio/Asian (South)/men/id00013/00092.mp4
