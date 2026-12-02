@@ -38,3 +38,4 @@ python eval_attacks.py --model real --coherence-weight 5   # adds the temporal-c
 - `temporal_coherence_penalty` is a **proxy**. To attack NSG-VD itself, recompute NSG features of the adversarial video inside a custom penalty.
 - If your model has an LSTM/GRU, cuDNN may refuse backward in eval mode. Wrap attacks in `torch.backends.cudnn.flags(enabled=False)`.
 - Report non-adaptive AND adaptive numbers. A defense that only helps against non-adaptive attacks is not a defense.
+# AIproject
