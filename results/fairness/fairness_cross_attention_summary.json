@@ -1,0 +1,34 @@
+{
+  "race_DPD": {
+    "mean": NaN,
+    "std": NaN
+  },
+  "race_EOD": {
+    "mean": NaN,
+    "std": NaN
+  },
+  "race_EODds": {
+    "mean": NaN,
+    "std": NaN
+  },
+  "race_WGA": {
+    "mean": 1.0,
+    "std": 0.0
+  },
+  "gender_DPD": {
+    "mean": NaN,
+    "std": NaN
+  },
+  "gender_EOD": {
+    "mean": NaN,
+    "std": NaN
+  },
+  "gender_EODds": {
+    "mean": NaN,
+    "std": NaN
+  },
+  "gender_WGA": {
+    "mean": 1.0,
+    "std": 0.0
+  }
+}

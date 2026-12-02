@@ -1,0 +1,1196 @@
+========== PYTHON ENVIRONMENTS ==========
+--- .venv/bin/python ---
+Python 3.14.4
+Torch: 2.11.0+cpu
+CUDA: False
+--- .venv311/bin/python ---
+Python 3.11.18
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'torch'
+
+========== EXISTING RESULT JSON FILES ==========
+
+--- results/ablations/ablation_summary.json ---
+{
+  "Video-Only (NSG-VD)": {
+    "auroc": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "eer": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "accuracy": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "f1": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "precision": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "recall": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    }
+  },
+  "Audio-Only (Audio NSG)": {
+    "auroc": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "eer": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "accuracy": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "f1": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "precision": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    },
+    "recall": {
+      "mean": 0.0,
+      "std": 0.0,
+      "all_seeds": []
+    }
+  },
+  "AV-Concat Fusion": {
+    "auroc": {
+      "mean": 0.8703703703703703,
+      "std": 0.03464497580346238,
+      "all_seeds": [
+        0.8333333333333334,
+        0.9166666666666666,
+        0.8611111111111112
+      ]
+    },
+    "eer": {
+      "mean": 0.20833333333333334,
+      "std": 0.11785113019775789,
+      "all_seeds": [
+        0.29166666666666663,
+        0.041666666666666685,
+        0.29166666666666663
+      ]
+    },
+    "accuracy": {
+      "mean": 0.6888888888888888,
+      "std": 0.11331154474650633,
+      "all_seeds": [
+        0.7333333333333333,
+        0.8,
+        0.5333333333333333
+      ]
+    },
+    "f1": {
+      "mean": 0.7484593837535014,
+      "std": 0.11567236980754726,
+      "all_seeds": [
+        0.8,
+        0.8571428571428571,
+        0.5882352941176471
+      ]
+    },
+    "precision": {
+      "mean": 1.0,
+      "std": 0.0,
+      "all_seeds": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "recall": {
+      "mean": 0.611111111111111,
+      "std": 0.1416394309331329,
+      "all_seeds": [
+        0.6666666666666666,
+        0.75,
+        0.4166666666666667
+      ]
+    }
+  },
+  "AV-Cross Attention": {
+    "auroc": {
+      "mean": 0.7592592592592594,
+      "std": 0.10475656017578482,
+      "all_seeds": [
+        0.8333333333333334,
+        0.6111111111111112,
+        0.8333333333333334
+      ]
+    },
+    "eer": {
+      "mean": 0.19444444444444442,
+      "std": 0.08561686115234689,
+      "all_seeds": [
+        0.08333333333333331,
+        0.20833333333333334,
+        0.29166666666666663
+      ]
+    },
+    "accuracy": {
+      "mean": 0.5777777777777778,
+      "std": 0.31894889098682944,
+      "all_seeds": [
+        0.8666666666666667,
+        0.13333333333333333,
+        0.7333333333333333
+      ]
+    },
+    "f1": {
+      "mean": 0.5696969696969697,
+      "std": 0.40529099387395123,
+      "all_seeds": [
+        0.9090909090909091,
+        0.0,
+        0.8
+      ]
+    },
+    "precision": {
+      "mean": 0.6666666666666666,
+      "std": 0.4714045207910317,
+      "all_seeds": [
+        1.0,
+        0.0,
+        1.0
+      ]
+    },
+    "recall": {
+      "mean": 0.5,
+      "std": 0.36004114991154784,
+      "all_seeds": [
+        0.8333333333333334,
+        0.0,
+        0.6666666666666666
+      ]
+    }
+  }
+}
+
+--- results/attacks/attack_features_results.json ---
+{
+  "n_samples": 15,
+  "budgets": [
+    0.01,
+    0.03,
+    0.1,
+    0.3
+  ],
+  "clean": {
+    "acc": 0.7333333333333333,
+    "fake_detect_rate": 0.75,
+    "auc": 0.6666666666666667
+  },
+  "threshold": 0.5248687267303467,
+  "focus_budget": 0.1,
+  "sweep": {
+    "random": [
+      {
+        "acc": 0.7333333333333333,
+        "fake_detect_rate": 0.75,
+        "auc": 0.6666666666666667
+      },
+      {
+        "acc": 0.7333333333333333,
+        "fake_detect_rate": 0.75,
+        "auc": 0.6666666666666667
+      },
+      {
+        "acc": 0.7333333333333333,
+        "fake_detect_rate": 0.75,
+        "auc": 0.6388888888888891
+      },
+      {
+        "acc": 0.6666666666666666,
+        "fake_detect_rate": 0.75,
+        "auc": 0.6944444444444444
+      }
+    ],
+    "audio": [
+      {
+        "acc": 0.4666666666666667,
+        "fake_detect_rate": 0.5,
+        "auc": 0.3888888888888889
+      },
+      {
+        "acc": 0.13333333333333333,
+        "fake_detect_rate": 0.16666666666666666,
+        "auc": 0.05555555555555556
+      },
+      {
+        "acc": 0.0,
+        "fake_detect_rate": 0.0,
+        "auc": 0.0
+      },
+      {
+        "acc": 0.0,
+        "fake_detect_rate": 0.0,
+        "auc": 0.0
+      }
+    ],
+    "video": [
+      {
+        "acc": 0.5333333333333333,
+        "fake_detect_rate": 0.5833333333333334,
+        "auc": 0.4722222222222222
+      },
+      {
+        "acc": 0.3333333333333333,
+        "fake_detect_rate": 0.4166666666666667,
+        "auc": 0.16666666666666669
+      },
+      {
+        "acc": 0.0,
+        "fake_detect_rate": 0.0,
+        "auc": 0.0
+      },
+      {
+        "acc": 0.0,
+        "fake_detect_rate": 0.0,
+        "auc": 0.0
+      }
+    ],
+    "joint": [
+      {
+        "acc": 0.4,
+        "fake_detect_rate": 0.5,
+        "auc": 0.22222222222222227
+      },
+      {
+        "acc": 0.06666666666666667,
+        "fake_detect_rate": 0.08333333333333333,
+        "auc": 0.0
+      },
+      {
+        "acc": 0.0,
+        "fake_detect_rate": 0.0,
+        "auc": 0.0
+      },
+      {
+        "acc": 0.0,
+        "fake_detect_rate": 0.0,
+        "auc": 0.0
+      }
+    ]
+  },
+  "note": "Feature-space attack, small-sample run",
+  "scores_focus": {
+    "labels": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "clean": [
+      0.5207229852676392,
+      0.551525354385376,
+      0.5152372121810913,
+      0.4833754301071167,
+      0.5161267518997192,
+      0.5101312398910522,
+      0.5297321081161499,
+      0.5739272832870483,
+      0.5521409511566162,
+      0.5493413209915161,
+      0.5684106349945068,
+      0.5271146297454834,
+      0.5322273969650269,
+      0.5527462959289551,
+      0.5599302053451538
+    ],
+    "joint": [
+      0.6547701358795166,
+      0.654821515083313,
+      0.6352492570877075,
+      0.4496201276779175,
+      0.4647098779678345,
+      0.4534718990325928,
+      0.46406126022338867,
+      0.4637432098388672,
+      0.4596031904220581,
+      0.46027636528015137,
+      0.455438494682312,
+      0.46435546875,
+      0.46233248710632324,
+      0.4591672420501709,
+      0.4550713300704956
+    ]
+  },
+  "transfer": {
+    "cross_attention (source)": {
+      "clean_acc": 0.7333333333333333,
+      "attacked_acc": 0.0
+    },
+    "concat (transfer)": {
+      "clean_acc": 0.8,
+      "attacked_acc": 0.8
+    }
+  },
+  "defense": {
+    "No defense": {
+      "clean_acc": 0.7333333333333333,
+      "attacked_acc": 0.0
+    },
+    "Feature smoothing": {
+      "clean_acc": 0.7333333333333333,
+      "attacked_acc": 0.0
+    }
+  }
+}
+
+--- results/audio_only/metrics_SV2TTS_seed42.json ---
+{
+  "auroc": 0.6944444444444444,
+  "eer": 0.5,
+  "accuracy": 0.8,
+  "f1": 0.8888888888888888,
+  "precision": 0.8,
+  "recall": 1.0,
+  "threshold": 0.33578354120254517,
+  "confusion_matrix": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      12
+    ]
+  ]
+}
+
+--- results/multimodal/all_experiments_summary.json ---
+{}
+
+--- results/multimodal/metrics_concat_seed1337.json ---
+{
+  "overall": {
+    "auroc": 0.9166666666666666,
+    "eer": 0.041666666666666685,
+    "accuracy": 0.8,
+    "f1": 0.8571428571428571,
+    "precision": 1.0,
+    "recall": 0.75,
+    "threshold": 0.5457282066345215,
+    "confusion_matrix": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        9
+      ]
+    ]
+  },
+  "category_breakdown": {
+    "RealVideo-RealAudio": {
+      "mean_score": 0.518722395102183,
+      "std_score": 0.011948630624401909,
+      "detection_rate": 0.0,
+      "count": 3
+    },
+    "FakeVideo-RealAudio": {
+      "mean_score": 0.5350442409515381,
+      "std_score": 0.02515378486761895,
+      "detection_rate": 0.4,
+      "count": 5
+    },
+    "RealVideo-FakeAudio": {
+      "mean_score": 0.5603668242692947,
+      "std_score": 0.014769156177752402,
+      "detection_rate": 1.0,
+      "count": 4
+    },
+    "FakeVideo-FakeAudio": {
+      "mean_score": 0.5538698434829712,
+      "std_score": 0.004160304439215174,
+      "detection_rate": 1.0,
+      "count": 3
+    }
+  },
+  "fusion_type": "concat",
+  "seed": 1337
+}
+
+--- results/multimodal/metrics_concat_seed2024.json ---
+{
+  "overall": {
+    "auroc": 0.8611111111111112,
+    "eer": 0.29166666666666663,
+    "accuracy": 0.5333333333333333,
+    "f1": 0.5882352941176471,
+    "precision": 1.0,
+    "recall": 0.4166666666666667,
+    "threshold": 0.5845690965652466,
+    "confusion_matrix": [
+      [
+        3,
+        0
+      ],
+      [
+        7,
+        5
+      ]
+    ]
+  },
+  "category_breakdown": {
+    "RealVideo-RealAudio": {
+      "mean_score": 0.5001941919326782,
+      "std_score": 0.04514169133846084,
+      "detection_rate": 0.0,
+      "count": 3
+    },
+    "FakeVideo-RealAudio": {
+      "mean_score": 0.5292091488838195,
+      "std_score": 0.06330999745232618,
+      "detection_rate": 0.2,
+      "count": 5
+    },
+    "RealVideo-FakeAudio": {
+      "mean_score": 0.5919916927814484,
+      "std_score": 0.016244176550905355,
+      "detection_rate": 0.5,
+      "count": 4
+    },
+    "FakeVideo-FakeAudio": {
+      "mean_score": 0.5966603954633077,
+      "std_score": 0.013345486454574977,
+      "detection_rate": 0.6666666666666666,
+      "count": 3
+    }
+  },
+  "fusion_type": "concat",
+  "seed": 2024
+}
+
+--- results/multimodal/metrics_concat_seed42.json ---
+{
+  "overall": {
+    "auroc": 0.8333333333333334,
+    "eer": 0.29166666666666663,
+    "accuracy": 0.7333333333333333,
+    "f1": 0.8,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "threshold": 0.565161943435669,
+    "confusion_matrix": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        8
+      ]
+    ]
+  },
+  "category_breakdown": {
+    "RealVideo-RealAudio": {
+      "mean_score": 0.523417075475057,
+      "std_score": 0.027500577474806442,
+      "detection_rate": 0.0,
+      "count": 3
+    },
+    "FakeVideo-RealAudio": {
+      "mean_score": 0.5322038650512695,
+      "std_score": 0.052517058215038284,
+      "detection_rate": 0.4,
+      "count": 5
+    },
+    "RealVideo-FakeAudio": {
+      "mean_score": 0.5885360538959503,
+      "std_score": 0.01841190047102054,
+      "detection_rate": 0.75,
+      "count": 4
+    },
+    "FakeVideo-FakeAudio": {
+      "mean_score": 0.5825633605321249,
+      "std_score": 0.01859500298013306,
+      "detection_rate": 1.0,
+      "count": 3
+    }
+  },
+  "fusion_type": "concat",
+  "seed": 42
+}
+
+--- results/multimodal/metrics_cross_attention_seed1337.json ---
+{
+  "overall": {
+    "auroc": 0.6111111111111112,
+    "eer": 0.20833333333333334,
+    "accuracy": 0.13333333333333333,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "threshold": 0.574350118637085,
+    "confusion_matrix": [
+      [
+        2,
+        1
+      ],
+      [
+        12,
+        0
+      ]
+    ]
+  },
+  "category_breakdown": {
+    "RealVideo-RealAudio": {
+      "mean_score": 0.5173651377360026,
+      "std_score": 0.04097807243518157,
+      "detection_rate": 0.3333333333333333,
+      "count": 3
+    },
+    "FakeVideo-RealAudio": {
+      "mean_score": 0.5112488269805908,
+      "std_score": 0.02065633142721323,
+      "detection_rate": 0.0,
+      "count": 5
+    },
+    "RealVideo-FakeAudio": {
+      "mean_score": 0.5501838028430939,
+      "std_score": 0.014607512814843543,
+      "detection_rate": 0.0,
+      "count": 4
+    },
+    "FakeVideo-FakeAudio": {
+      "mean_score": 0.5469653209050497,
+      "std_score": 0.006597772378889473,
+      "detection_rate": 0.0,
+      "count": 3
+    }
+  },
+  "fusion_type": "cross_attention",
+  "seed": 1337,
+  "desynchronization_analysis": {
+    "shift_-4": {
+      "shift_steps": -4,
+      "mean_anomaly_score": 0.537293267250061,
+      "accuracy": 0.2,
+      "f1": 0.0
+    },
+    "shift_-2": {
+      "shift_steps": -2,
+      "mean_anomaly_score": 0.5320033470789591,
+      "accuracy": 0.2,
+      "f1": 0.0
+    },
+    "shift_-1": {
+      "shift_steps": -1,
+      "mean_anomaly_score": 0.530711849530538,
+      "accuracy": 0.2,
+      "f1": 0.0
+    },
+    "shift_0": {
+      "shift_steps": 0,
+      "mean_anomaly_score": 0.5299980481465657,
+      "accuracy": 0.13333333333333333,
+      "f1": 0.0
+    },
+    "shift_1": {
+      "shift_steps": 1,
+      "mean_anomaly_score": 0.5300343831380209,
+      "accuracy": 0.2,
+      "f1": 0.0
+    },
+    "shift_2": {
+      "shift_steps": 2,
+      "mean_anomaly_score": 0.5324684619903565,
+      "accuracy": 0.2,
+      "f1": 0.0
+    },
+    "shift_4": {
+      "shift_steps": 4,
+      "mean_anomaly_score": 0.538758412996928,
+      "accuracy": 0.2,
+      "f1": 0.0
+    }
+  }
+}
+
+--- results/multimodal/metrics_cross_attention_seed2024.json ---
+{
+  "overall": {
+    "auroc": 0.8333333333333334,
+    "eer": 0.29166666666666663,
+    "accuracy": 0.7333333333333333,
+    "f1": 0.8,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "threshold": 0.6069157123565674,
+    "confusion_matrix": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        8
+      ]
+    ]
+  },
+  "category_breakdown": {
+    "RealVideo-RealAudio": {
+      "mean_score": 0.521143356959025,
+      "std_score": 0.02197512870142138,
+      "detection_rate": 0.0,
+      "count": 3
+    },
+    "FakeVideo-RealAudio": {
+      "mean_score": 0.5449580669403076,
+      "std_score": 0.06085291235794624,
+      "detection_rate": 0.4,
+      "count": 5
+    },
+    "RealVideo-FakeAudio": {
+      "mean_score": 0.615473672747612,
+      "std_score": 0.0046447233198047815,
+      "detection_rate": 1.0,
+      "count": 4
+    },
+    "FakeVideo-FakeAudio": {
+      "mean_score": 0.6154769062995911,
+      "std_score": 0.012037185021424692,
+      "detection_rate": 0.6666666666666666,
+      "count": 3
+    }
+  },
+  "fusion_type": "cross_attention",
+  "seed": 2024,
+  "desynchronization_analysis": {
+    "shift_-4": {
+      "shift_steps": -4,
+      "mean_anomaly_score": 0.5919050812721253,
+      "accuracy": 0.6666666666666666,
+      "f1": 0.7368421052631579
+    },
+    "shift_-2": {
+      "shift_steps": -2,
+      "mean_anomaly_score": 0.5827780365943909,
+      "accuracy": 0.6666666666666666,
+      "f1": 0.7368421052631579
+    },
+    "shift_-1": {
+      "shift_steps": -1,
+      "mean_anomaly_score": 0.5773203134536743,
+      "accuracy": 0.7333333333333333,
+      "f1": 0.8
+    },
+    "shift_0": {
+      "shift_steps": 0,
+      "mean_anomaly_score": 0.5731030543645222,
+      "accuracy": 0.7333333333333333,
+      "f1": 0.8
+    },
+    "shift_1": {
+      "shift_steps": 1,
+      "mean_anomaly_score": 0.5760307312011719,
+      "accuracy": 0.7333333333333333,
+      "f1": 0.8
+    },
+    "shift_2": {
+      "shift_steps": 2,
+      "mean_anomaly_score": 0.5824498136838278,
+      "accuracy": 0.6666666666666666,
+      "f1": 0.7368421052631579
+    },
+    "shift_4": {
+      "shift_steps": 4,
+      "mean_anomaly_score": 0.5932252724965413,
+      "accuracy": 0.6,
+      "f1": 0.6666666666666666
+    }
+  }
+}
+
+--- results/multimodal/metrics_cross_attention_seed42.json ---
+{
+  "overall": {
+    "auroc": 0.8333333333333334,
+    "eer": 0.08333333333333331,
+    "accuracy": 0.8666666666666667,
+    "f1": 0.9090909090909091,
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "threshold": 0.5401281118392944,
+    "confusion_matrix": [
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        10
+      ]
+    ]
+  },
+  "category_breakdown": {
+    "RealVideo-RealAudio": {
+      "mean_score": 0.5150100390116373,
+      "std_score": 0.005250551729312754,
+      "detection_rate": 0.0,
+      "count": 3
+    },
+    "FakeVideo-RealAudio": {
+      "mean_score": 0.5335017204284668,
+      "std_score": 0.03731913391110552,
+      "detection_rate": 0.6,
+      "count": 5
+    },
+    "RealVideo-FakeAudio": {
+      "mean_score": 0.6123772263526917,
+      "std_score": 0.011533807674449247,
+      "detection_rate": 1.0,
+      "count": 4
+    },
+    "FakeVideo-FakeAudio": {
+      "mean_score": 0.6252438624699911,
+      "std_score": 0.010084604899506463,
+      "detection_rate": 1.0,
+      "count": 3
+    }
+  },
+  "fusion_type": "cross_attention",
+  "seed": 42,
+  "desynchronization_analysis": {
+    "shift_-4": {
+      "shift_steps": -4,
+      "mean_anomaly_score": 0.5587966322898865,
+      "accuracy": 0.7333333333333333,
+      "f1": 0.8181818181818182
+    },
+    "shift_-2": {
+      "shift_steps": -2,
+      "mean_anomaly_score": 0.5604549010594686,
+      "accuracy": 0.8,
+      "f1": 0.8695652173913043
+    },
+    "shift_-1": {
+      "shift_steps": -1,
+      "mean_anomaly_score": 0.5637010733286539,
+      "accuracy": 0.8666666666666667,
+      "f1": 0.9090909090909091
+    },
+    "shift_0": {
+      "shift_steps": 0,
+      "mean_anomaly_score": 0.5691852807998657,
+      "accuracy": 0.8666666666666667,
+      "f1": 0.9090909090909091
+    },
+    "shift_1": {
+      "shift_steps": 1,
+      "mean_anomaly_score": 0.5636181553204854,
+      "accuracy": 0.8666666666666667,
+      "f1": 0.9090909090909091
+    },
+    "shift_2": {
+      "shift_steps": 2,
+      "mean_anomaly_score": 0.5592153271039327,
+      "accuracy": 0.8,
+      "f1": 0.8571428571428571
+    },
+    "shift_4": {
+      "shift_steps": 4,
+      "mean_anomaly_score": 0.5557954708735148,
+      "accuracy": 0.8,
+      "f1": 0.8695652173913043
+    }
+  }
+}
+
+--- results/robustness/robustness_cross_attention.json ---
+{
+  "threshold": 0.5248687267303467,
+  "fusion_type": "cross_attention",
+  "conditions": {
+    "clean@clean": {
+      "corruption": "clean",
+      "modality": "-",
+      "level": "clean",
+      "severity": 0,
+      "xlabel": "",
+      "n": 15,
+      "auc": 0.6666666666666666,
+      "accuracy": 0.7333333333333333,
+      "balanced_accuracy": 0.7083333333333333,
+      "tpr": 0.75,
+      "fpr": 0.33333333333333337,
+      "mean_score_real": 0.5291618506113688,
+      "mean_score_fake": 0.5379336873690287,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 0.3333333333333333,
+        "FakeVideo-RealAudio": 0.4,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "reencode_control@crf18": {
+      "corruption": "reencode_control",
+      "modality": "video",
+      "level": "crf18",
+      "severity": 1,
+      "xlabel": "control",
+      "n": 15,
+      "auc": 0.6388888888888888,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5467161734898885,
+      "mean_score_fake": 0.5494201978047689,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_h264_crf@28": {
+      "corruption": "video_h264_crf",
+      "modality": "video",
+      "level": "28",
+      "severity": 1,
+      "xlabel": "H.264 CRF (higher = worse)",
+      "n": 15,
+      "auc": 0.3611111111111111,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5609399080276489,
+      "mean_score_fake": 0.5581371684869131,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_h264_crf@35": {
+      "corruption": "video_h264_crf",
+      "modality": "video",
+      "level": "35",
+      "severity": 2,
+      "xlabel": "H.264 CRF (higher = worse)",
+      "n": 15,
+      "auc": 0.1388888888888889,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5484042565027872,
+      "mean_score_fake": 0.5443102717399597,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_h264_crf@42": {
+      "corruption": "video_h264_crf",
+      "modality": "video",
+      "level": "42",
+      "severity": 3,
+      "xlabel": "H.264 CRF (higher = worse)",
+      "n": 15,
+      "auc": 0.6944444444444444,
+      "accuracy": 0.8666666666666667,
+      "balanced_accuracy": 0.6666666666666666,
+      "tpr": 1.0,
+      "fpr": 0.6666666666666667,
+      "mean_score_real": 0.5287516911824545,
+      "mean_score_fake": 0.5322410265604655,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 0.6666666666666666,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_downscale@2": {
+      "corruption": "video_downscale",
+      "modality": "video",
+      "level": "2",
+      "severity": 1,
+      "xlabel": "downscale factor",
+      "n": 15,
+      "auc": 0.6388888888888888,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5482437610626221,
+      "mean_score_fake": 0.5500279068946838,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_downscale@4": {
+      "corruption": "video_downscale",
+      "modality": "video",
+      "level": "4",
+      "severity": 2,
+      "xlabel": "downscale factor",
+      "n": 15,
+      "auc": 0.3055555555555556,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5516508420308431,
+      "mean_score_fake": 0.5504875580469767,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_downscale@8": {
+      "corruption": "video_downscale",
+      "modality": "video",
+      "level": "8",
+      "severity": 3,
+      "xlabel": "downscale factor",
+      "n": 15,
+      "auc": 0.5833333333333334,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "mean_score_real": 0.5430496136347452,
+      "mean_score_fake": 0.5446382264296213,
+      "detection_rate_by_category": {
+        "RealVideo-RealAudio": 1.0,
+        "FakeVideo-RealAudio": 1.0,
+        "RealVideo-FakeAudio": 1.0,
+        "FakeVideo-FakeAudio": 1.0
+      }
+    },
+    "video_blur@1": {
+      
+
+========== EXISTING CSV SUMMARY ==========
+
+results/audio_only/predictions_audio_SV2TTS_seed42.csv
+Rows: 15
+Columns: ['sample_id', 'ground_truth', 'predicted_score', 'predicted_label']
+
+results/multimodal/predictions_multimodal_concat_seed1337.csv
+Rows: 15
+Columns: ['sample_id', 'category', 'ground_truth', 'predicted_score', 'predicted_label']
+
+results/multimodal/predictions_multimodal_concat_seed2024.csv
+Rows: 15
+Columns: ['sample_id', 'category', 'ground_truth', 'predicted_score', 'predicted_label']
+
+results/multimodal/predictions_multimodal_concat_seed42.csv
+Rows: 15
+Columns: ['sample_id', 'category', 'ground_truth', 'predicted_score', 'predicted_label']
+
+results/multimodal/predictions_multimodal_cross_attention_seed1337.csv
+Rows: 15
+Columns: ['sample_id', 'category', 'ground_truth', 'predicted_score', 'predicted_label']
+
+results/multimodal/predictions_multimodal_cross_attention_seed2024.csv
+Rows: 15
+Columns: ['sample_id', 'category', 'ground_truth', 'predicted_score', 'predicted_label']
+
+results/multimodal/predictions_multimodal_cross_attention_seed42.csv
+Rows: 15
+Columns: ['sample_id', 'category', 'ground_truth', 'predicted_score', 'predicted_label']
+
+results/robustness/adv_sweep.csv
+Rows: 60
+Columns: ['attack', 'eps_video', 'eps_audio', 'defense', 'adaptive', 'acc', 'asr', 'snr_db', 'linf_video', 'n']
+
+results/robustness/robustness_cross_attention.csv
+Rows: 23
+Columns: ['corruption', 'modality', 'level', 'severity', 'n', 'auc', 'accuracy', 'balanced_accuracy', 'tpr', 'fpr', 'mean_score_real', 'mean_score_fake']
+
+========== IMPORTANT CODE CHECKS ==========
+repo_adapter.py:3:I have not seen model.py or your dataset classes, so the names below are
+repo_adapter.py:4:guesses taken from your folder tree. Replace the TODO blocks.
+repo_adapter.py:69:        # TODO: translate to your model's real signature, e.g.
+repo_adapter.py:77:        raise NotImplementedError
+repo_adapter.py:81:    # TODO: import your real classes (guesses from your tree):
+repo_adapter.py:83:    #   from data.multimodal_dataset.fakeavceleb_dataset import FakeAVCelebDataset
+repo_adapter.py:84:    # inner = CrossAttentionFusion(...); inner.load_state_dict(torch.load(ckpt, map_location=device))
+repo_adapter.py:85:    # loader = DataLoader(FakeAVCelebDataset(split="test"), batch_size=8)
+repo_adapter.py:88:    raise NotImplementedError("Edit repo_adapter.build_real() for your model")
+eval_attacks.py:78:    p = argparse.ArgumentParser()
+eval_attacks.py:79:    p.add_argument("--model", default="toy")
+eval_attacks.py:80:    p.add_argument("--eps", default="2/255:0.001,4/255:0.003,8/255:0.005",
+eval_attacks.py:82:    p.add_argument("--steps", type=int, default=10)
+eval_attacks.py:83:    p.add_argument("--shifts-ms", default="-200,-100,-40,40,100,200")
+eval_attacks.py:84:    p.add_argument("--coherence-weight", type=float, default=0.0,
+eval_attacks.py:86:    p.add_argument("--out", default="results/robustness/adv_sweep.csv")
+eval_attacks.py:87:    p.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
+eval_attacks.py:88:    p.add_argument("--selftest", action="store_true")
+attack_sweep.py:32:    load ckpts/multimodal_cross_attention_seed42_best.pth into it, and reuse your dataset class
+attack_sweep.py:33:    (data/multimodal_dataset/fakeavceleb_dataset.py) but return raw wav/frames.
+attack_sweep.py:35:    raise NotImplementedError("Fill in load_model_and_data() for your project")
+attack_sweep.py:74:    ap = argparse.ArgumentParser()
+attack_sweep.py:75:    ap.add_argument("--max-batches", type=int, default=5)
+attack_sweep.py:76:    ap.add_argument("--out", default="results/attacks")
+attack_sweep.py:77:    ap.add_argument("--advtrained", default=None, help="optional: path to adversarially trained checkpoint")
+attack_sweep.py:124:        # TODO: build a second model like load_model_and_data() does, load args.advtrained into it,
+run_audio_baseline.py:3:Executes end-to-end training, checkpointing, and evaluation for audio-only deepfake detection.
+run_video_baseline.py:3:Executes end-to-end training, checkpointing, and evaluation for video-only deepfake detection.
+run_ablations.py:13:Strictly requires real dataset features; raises clear error if missing.
+run_ablations.py:67:    parser = argparse.ArgumentParser(description="Run Multimodal NSG Ablation Study")
+run_ablations.py:68:    parser.add_argument("--seeds", nargs="+", type=int, default=[42, 1337, 2024])
+run_ablations.py:69:    parser.add_argument("--epochs", type=int, default=15)
+run_ablations.py:70:    parser.add_argument("--output_dir", type=str, default="results/ablations")
+run_ablations.py:111:                 "--checkpoint", f"ckpts/standard-SEINE_seed{seed}-mp.pth"],
+run_ablations.py:129:                 "--checkpoint", f"ckpts/audio/audio_nsg_SV2TTS_seed{seed}_best.pth"],
+run_ablations.py:148:                 "--checkpoint", f"ckpts/multimodal_concat_seed{seed}_best.pth"],
+run_ablations.py:169:                 "--checkpoint", f"ckpts/multimodal_cross_attention_seed{seed}_best.pth"],
+train_multimodal.py:16:from data.multimodal_dataset.fakeavceleb_dataset import FakeAVCelebDataset
+train_multimodal.py:17:from data.multimodal_dataset.multimodal_dataset import MultimodalDataset, PairedMultimodalDataset
+train_multimodal.py:19:from utils.checkpoint import save_checkpoint
+train_multimodal.py:24:    parser = argparse.ArgumentParser(description="Train Multimodal Audio-Visual NSG Detector")
+train_multimodal.py:25:    parser.add_argument("--config", type=str, default="configs/multimodal.yaml")
+train_multimodal.py:26:    parser.add_argument("--fusion_type", type=str, default=None)
+train_multimodal.py:27:    parser.add_argument("--epochs", type=int, default=None)
+train_multimodal.py:28:    parser.add_argument("--lr", type=float, default=None)
+train_multimodal.py:29:    parser.add_argument("--batch_size", type=int, default=None)
+train_multimodal.py:30:    parser.add_argument("--device", type=str, default="cpu")
+train_multimodal.py:31:    parser.add_argument("--seed", type=int, default=42)
+train_multimodal.py:47:    batch_size = args.batch_size or cfg.get("dataset", {}).get("batch_size", 16)
+train_multimodal.py:51:    ckpt_dir = cfg.get("training", {}).get("checkpoint_dir", "ckpts")
+train_multimodal.py:56:    # 1. Datasets & Loaders
+train_multimodal.py:57:    raw_train = FakeAVCelebDataset(split="train", seed=args.seed)
+train_multimodal.py:58:    raw_val = FakeAVCelebDataset(split="val", seed=args.seed)
+train_multimodal.py:60:    train_dataset = MultimodalDataset(
+train_multimodal.py:63:    val_dataset = MultimodalDataset(
+train_multimodal.py:67:    paired_train = PairedMultimodalDataset(train_dataset)
+train_multimodal.py:119:            save_checkpoint(
+train_multimodal.py:133:        [train_dataset[i][0] for i in range(len(train_dataset)) if int(train_dataset.base_dataset.samples[i]["binary_label"]) == 0]
+train_multimodal.py:136:        [train_dataset[i][1] for i in range(len(train_dataset)) if int(train_dataset.base_dataset.samples[i]["binary_label"]) == 0]
+train_multimodal.py:142:    val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
+train_audio.py:16:from data.audio_dataset.audio_dataset import AudioDataset, PairedAudioDataset
+train_audio.py:19:from utils.checkpoint import save_checkpoint
+train_audio.py:24:    parser = argparse.ArgumentParser(description="Train Audio Deep MMD")
+train_audio.py:25:    parser.add_argument("--config", type=str, default="configs/audio.yaml")
+train_audio.py:26:    parser.add_argument("--generation_model", type=str, default=None)
+train_audio.py:27:    parser.add_argument("--epochs", type=int, default=None)
+train_audio.py:28:    parser.add_argument("--lr", type=float, default=None)
+train_audio.py:29:    parser.add_argument("--batch_size", type=int, default=None)
+train_audio.py:30:    parser.add_argument("--device", type=str, default="cpu")
+train_audio.py:31:    parser.add_argument("--seed", type=int, default=42)
+train_audio.py:49:    ckpt_dir = cfg.get("training", {}).get("checkpoint_dir", "ckpts/audio")
+train_audio.py:54:    # 1. Datasets & Loaders
+train_audio.py:55:    train_dataset = AudioDataset(
+train_audio.py:59:    val_dataset = AudioDataset(
+train_audio.py:64:    paired_train = PairedAudioDataset(train_dataset)
+train_audio.py:123:            save_checkpoint(
+train_audio.py:139:        [train_dataset[i][0] for i in range(len(train_dataset)) if train_dataset.labels[i] == 0]
+train_audio.py:146:    val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
+train_dMMD.py:16:from data.feature_dataset.score_feature_dataset import PairedScoreFeatureDataset, ScoreFeatureDataset
+train_dMMD.py:18:from utils.checkpoint import save_checkpoint
+train_dMMD.py:23:    parser = argparse.ArgumentParser(description="Train Video Deep MMD (NSG-VD)")
+train_dMMD.py:24:    parser.add_argument("--config", type=str, default="configs/video.yaml")
+train_dMMD.py:25:    parser.add_argument("--generation_model", type=str, default=None)
+train_dMMD.py:26:    parser.add_argument("--epochs", type=int, default=None)
+train_dMMD.py:27:    parser.add_argument("--lr", type=float, default=None)
+train_dMMD.py:28:    parser.add_argument("--batch_size", type=int, default=None)
+train_dMMD.py:29:    parser.add_argument("--device", type=str, default="cpu")
+train_dMMD.py:30:    parser.add_argument("--seed", type=int, default=42)
+train_dMMD.py:49:    ckpt_dir = cfg.get("training", {}).get("checkpoint_dir", "ckpts")
+train_dMMD.py:54:    # 1. Dataset & DataLoader
+train_dMMD.py:55:    train_dataset = ScoreFeatureDataset(
+train_dMMD.py:60:    val_dataset = ScoreFeatureDataset(
+train_dMMD.py:66:    paired_train = PairedScoreFeatureDataset(train_dataset)
+train_dMMD.py:120:            save_checkpoint(
+train_dMMD.py:134:        [train_dataset[i][0].mean(dim=0) if train_dataset[i][0].dim() == 2 else train_dataset[i][0]
+train_dMMD.py:135:         for i in range(len(train_dataset)) if train_dataset.labels[i] == 0]
+train_dMMD.py:140:    val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
+scripts/prepare_fakeavceleb.py:1:"""Script for verifying FakeAVCeleb dataset and creating identity-leakage-free splits.
+scripts/prepare_fakeavceleb.py:15:from data.multimodal_dataset.split_manager import FakeAVCelebSplitManager
+scripts/prepare_fakeavceleb.py:19:    parser = argparse.ArgumentParser(description="Prepare real FakeAVCeleb identity splits")
+scripts/prepare_fakeavceleb.py:20:    parser.add_argument("--root_dir", type=str, default="data/FakeAVCeleb")
+scripts/prepare_fakeavceleb.py:21:    parser.add_argument("--meta_csv", type=str, default=None)
+scripts/prepare_fakeavceleb.py:22:    parser.add_argument("--output_split_dir", type=str, default="data/multimodal_dataset/splits")
+scripts/prepare_fakeavceleb.py:23:    parser.add_argument("--train_ratio", type=float, default=0.70)
+scripts/prepare_fakeavceleb.py:24:    parser.add_argument("--val_ratio", type=float, default=0.15)
+scripts/prepare_fakeavceleb.py:25:    parser.add_argument("--test_ratio", type=float, default=0.15)
+scripts/prepare_fakeavceleb.py:26:    parser.add_argument("--seed", type=int, default=42)
+scripts/prepare_fakeavceleb.py:30:    print(" FakeAVCeleb Identity-Aware Dataset Preparation ")
+scripts/prepare_fakeavceleb.py:34:        dataset_root=args.root_dir,
+scripts/prepare_fakeavceleb.py:43:        samples = manager.scan_dataset()
+scripts/prepare_fakeavceleb.py:46:        print("\n[Success] Dataset splits successfully generated with zero identity leakage.")
+scripts/verify_real_dataset.py:1:"""Verification script for Real FakeAVCeleb Dataset.
+scripts/verify_real_dataset.py:3:Inspects dataset structure, counts video files per category, verifies audio/video
+scripts/verify_real_dataset.py:14:from data.multimodal_dataset.split_manager import FakeAVCelebSplitManager
+scripts/verify_real_dataset.py:18:    parser = argparse.ArgumentParser(description="Verify FakeAVCeleb Dataset Integrity")
+scripts/verify_real_dataset.py:19:    parser.add_argument("--dataset_dir", type=str, default="data/FakeAVCeleb")
+scripts/verify_real_dataset.py:20:    parser.add_argument("--video_frames_dir", type=str, default="data/processed/video_frames")
+scripts/verify_real_dataset.py:21:    parser.add_argument("--audio_wav_dir", type=str, default="data/processed/audio_wav")
+scripts/verify_real_dataset.py:22:    parser.add_argument("--video_feat_dir", type=str, default="data/features/video")
+scripts/verify_real_dataset.py:23:    parser.add_argument("--audio_feat_dir", type=str, default="data/features/audio")
+scripts/verify_real_dataset.py:27:    print(" FakeAVCeleb Real Dataset Verification ")
+scripts/verify_real_dataset.py:30:    # 1. Check dataset root directory
+scripts/verify_real_dataset.py:31:    if not os.path.exists(args.dataset_dir):
+scripts/verify_real_dataset.py:32:        print(f"[STATUS: MISSING] Dataset root '{args.dataset_dir}' does not exist.")
+scripts/verify_real_dataset.py:33:        print(f"Please download FakeAVCeleb and place it into '{args.dataset_dir}'.")
+scripts/verify_real_dataset.py:42:        cat_p = os.path.join(args.dataset_dir, cat)
+scripts/verify_real_dataset.py:67:        manager = FakeAVCelebSplitManager(dataset_root=args.dataset_dir)
+scripts/verify_real_dataset.py:68:        samples = manager.scan_dataset()
+
+========== REQUIREMENTS ==========
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+pyyaml>=6.0
+tqdm>=4.65.0
+matplotlib>=3.7.0
+soundfile>=0.12.0
+pillow>=9.5.0
+opencv-python>=4.8.0
+imageio-ffmpeg>=0.6.0
+gdown>=6.0.0

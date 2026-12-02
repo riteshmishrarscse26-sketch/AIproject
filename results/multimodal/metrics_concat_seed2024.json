@@ -1,0 +1,37 @@
+{
+    "overall": {
+        "auroc": 1.0,
+        "eer": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "threshold": 0.5644763708114624,
+        "confusion_matrix": [
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                1
+            ]
+        ]
+    },
+    "category_breakdown": {
+        "RealVideo-RealAudio": {
+            "mean_score": 0.4268561005592346,
+            "std_score": 0.0,
+            "detection_rate": 0.0,
+            "count": 1
+        },
+        "RealVideo-FakeAudio": {
+            "mean_score": 0.6237600445747375,
+            "std_score": 0.0,
+            "detection_rate": 1.0,
+            "count": 1
+        }
+    },
+    "fusion_type": "concat",
+    "seed": 2024
+}

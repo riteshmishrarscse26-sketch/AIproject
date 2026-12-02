@@ -1,47 +1,35 @@
 {
     "overall": {
-        "auroc": 0.6666666666666667,
-        "eer": 0.29166666666666663,
-        "accuracy": 0.7333333333333333,
-        "f1": 0.8181818181818182,
-        "precision": 0.9,
-        "recall": 0.75,
-        "threshold": 0.5248687267303467,
+        "auroc": 1.0,
+        "eer": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "threshold": 0.6181184649467468,
         "confusion_matrix": [
             [
-                2,
-                1
+                1,
+                0
             ],
             [
-                3,
-                9
+                0,
+                1
             ]
         ]
     },
     "category_breakdown": {
         "RealVideo-RealAudio": {
-            "mean_score": 0.5291618506113688,
-            "std_score": 0.015971185561854777,
-            "detection_rate": 0.3333333333333333,
-            "count": 3
-        },
-        "FakeVideo-RealAudio": {
-            "mean_score": 0.5226585626602173,
-            "std_score": 0.02973644104726545,
-            "detection_rate": 0.4,
-            "count": 5
+            "mean_score": 0.453668475151062,
+            "std_score": 0.0,
+            "detection_rate": 0.0,
+            "count": 1
         },
         "RealVideo-FakeAudio": {
-            "mean_score": 0.5492518842220306,
-            "std_score": 0.014709439771873705,
+            "mean_score": 0.7322442531585693,
+            "std_score": 0.0,
             "detection_rate": 1.0,
-            "count": 4
-        },
-        "FakeVideo-FakeAudio": {
-            "mean_score": 0.5483012994130453,
-            "std_score": 0.011738253520189049,
-            "detection_rate": 1.0,
-            "count": 3
+            "count": 1
         }
     },
     "fusion_type": "cross_attention",
@@ -49,45 +37,45 @@
     "desynchronization_analysis": {
         "shift_-4": {
             "shift_steps": -4,
-            "mean_anomaly_score": 0.5641019980112711,
-            "accuracy": 0.7333333333333333,
-            "f1": 0.8461538461538461
+            "mean_anomaly_score": 0.6507571935653687,
+            "accuracy": 1.0,
+            "f1": 1.0
         },
         "shift_-2": {
             "shift_steps": -2,
-            "mean_anomaly_score": 0.5565589507420857,
-            "accuracy": 0.7333333333333333,
-            "f1": 0.8461538461538461
+            "mean_anomaly_score": 0.6324382126331329,
+            "accuracy": 1.0,
+            "f1": 1.0
         },
         "shift_-1": {
             "shift_steps": -1,
-            "mean_anomaly_score": 0.5498605887095134,
-            "accuracy": 0.7333333333333333,
-            "f1": 0.8461538461538461
+            "mean_anomaly_score": 0.6115231513977051,
+            "accuracy": 1.0,
+            "f1": 1.0
         },
         "shift_0": {
             "shift_steps": 0,
-            "mean_anomaly_score": 0.5361793200174968,
-            "accuracy": 0.7333333333333333,
-            "f1": 0.8181818181818182
+            "mean_anomaly_score": 0.5929563641548157,
+            "accuracy": 1.0,
+            "f1": 1.0
         },
         "shift_1": {
             "shift_steps": 1,
-            "mean_anomaly_score": 0.5514217376708984,
-            "accuracy": 0.7333333333333333,
-            "f1": 0.8461538461538461
+            "mean_anomaly_score": 0.6133970618247986,
+            "accuracy": 1.0,
+            "f1": 1.0
         },
         "shift_2": {
             "shift_steps": 2,
-            "mean_anomaly_score": 0.5582355737686158,
-            "accuracy": 0.7333333333333333,
-            "f1": 0.8461538461538461
+            "mean_anomaly_score": 0.624579906463623,
+            "accuracy": 1.0,
+            "f1": 1.0
         },
         "shift_4": {
             "shift_steps": 4,
-            "mean_anomaly_score": 0.5644494771957398,
-            "accuracy": 0.7333333333333333,
-            "f1": 0.8461538461538461
+            "mean_anomaly_score": 0.6344925463199615,
+            "accuracy": 1.0,
+            "f1": 1.0
         }
     }
 }

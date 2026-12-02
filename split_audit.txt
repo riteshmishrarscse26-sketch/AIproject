@@ -1,0 +1,114 @@
+FAKEAVCELEB SPLIT AND PREPARED-DATA AUDIT
+Project root: /home/ritesh/Downloads/AI Project
+This is a read-only diagnostic; no files are changed.
+==============================================================================
+
+SPLIT DIRECTORY: data/verified_v1/splits
+------------------------------------------------------------------------------
+
+TRAIN: 14207 rows
+Columns: ['sample_id', 'identity_id', 'category', 'race', 'gender', 'filename', 'video_path', 'video_label', 'audio_label', 'joint_label']
+Example: sample_id=RealVideo-RealAudio_African_men_id00001_00000 | filename=00000.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id00001/00000.mp4 | video_label=0 | audio_label=0
+Example: sample_id=RealVideo-RealAudio_African_men_id00001_00020 | filename=00020.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id00001/00020.mp4 | video_label=0 | audio_label=0
+Example: sample_id=RealVideo-RealAudio_African_men_id00011_00010 | filename=00010.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id00011/00010.mp4 | video_label=0 | audio_label=0
+
+VAL: 3245 rows
+Columns: ['sample_id', 'identity_id', 'category', 'race', 'gender', 'filename', 'video_path', 'video_label', 'audio_label', 'joint_label']
+Example: sample_id=RealVideo-RealAudio_African_men_id00076_00109 | filename=00109.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id00076/00109.mp4 | video_label=0 | audio_label=0
+Example: sample_id=RealVideo-RealAudio_African_men_id00478_00206 | filename=00206.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id00478/00206.mp4 | video_label=0 | audio_label=0
+Example: sample_id=RealVideo-RealAudio_African_men_id01920_00099 | filename=00099.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id01920/00099.mp4 | video_label=0 | audio_label=0
+
+TEST: 2889 rows
+Columns: ['sample_id', 'identity_id', 'category', 'race', 'gender', 'filename', 'video_path', 'video_label', 'audio_label', 'joint_label']
+Example: sample_id=RealVideo-RealAudio_African_men_id00761_00072 | filename=00072.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id00761/00072.mp4 | video_label=0 | audio_label=0
+Example: sample_id=RealVideo-RealAudio_African_men_id01207_00320 | filename=00320.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id01207/00320.mp4 | video_label=0 | audio_label=0
+Example: sample_id=RealVideo-RealAudio_African_men_id01544_00044 | filename=00044.mp4 | video_path=/home/ritesh/Downloads/AI Project/data/FakeAVCeleb/RealVideo-RealAudio/African/men/id01544/00044.mp4 | video_label=0 | audio_label=0
+
+IDENTITY COUNTS (explicit column or idXXXXX inferred from paths)
+train: 363 unique identities
+val: 78 unique identities
+test: 77 unique identities
+train ∩ val: 0 overlapping identities
+train ∩ test: 0 overlapping identities
+val ∩ test: 0 overlapping identities
+
+JOINT LABEL / MODALITY LABEL COUNTS
+train.video_label: {'0': 739, '1': 13468}
+train.audio_label: {'0': 6374, '1': 7833}
+train.joint_label: {'0': 369, '1': 13838}
+val.video_label: {'0': 156, '1': 3089}
+val.audio_label: {'0': 1378, '1': 1867}
+val.joint_label: {'0': 78, '1': 3167}
+test.video_label: {'0': 155, '1': 2734}
+test.audio_label: {'0': 1229, '1': 1660}
+test.joint_label: {'0': 78, '1': 2811}
+
+SPLIT DIRECTORY: data/multimodal_dataset/splits
+------------------------------------------------------------------------------
+
+TRAIN: 70 rows
+Columns: ['sample_id', 'subject_id', 'category', 'binary_label', 'video_path', 'rel_path']
+Example: sample_id=RealVideo-RealAudio_Caucasian (European)_women_id00020_00019 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/Caucasian (European)/women/id00020/00019.mp4 | rel_path=RealVideo-RealAudio/Caucasian (European)/women/id00020/00019.mp4
+Example: sample_id=RealVideo-RealAudio_Caucasian (European)_women_id00010_00009 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/Caucasian (European)/women/id00010/00009.mp4 | rel_path=RealVideo-RealAudio/Caucasian (European)/women/id00010/00009.mp4
+Example: sample_id=RealVideo-RealAudio_Caucasian (American)_women_id00019_00018 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/Caucasian (American)/women/id00019/00018.mp4 | rel_path=RealVideo-RealAudio/Caucasian (American)/women/id00019/00018.mp4
+
+VAL: 15 rows
+Columns: ['sample_id', 'subject_id', 'category', 'binary_label', 'video_path', 'rel_path']
+Example: sample_id=RealVideo-RealAudio_Caucasian (European)_men_id00005_00004 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/Caucasian (European)/men/id00005/00004.mp4 | rel_path=RealVideo-RealAudio/Caucasian (European)/men/id00005/00004.mp4
+Example: sample_id=RealVideo-RealAudio_Caucasian (European)_men_id00005_00024 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/Caucasian (European)/men/id00005/00024.mp4 | rel_path=RealVideo-RealAudio/Caucasian (European)/men/id00005/00024.mp4
+Example: sample_id=RealVideo-RealAudio_Asian (South)_women_id00008_00007 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/Asian (South)/women/id00008/00007.mp4 | rel_path=RealVideo-RealAudio/Asian (South)/women/id00008/00007.mp4
+
+TEST: 15 rows
+Columns: ['sample_id', 'subject_id', 'category', 'binary_label', 'video_path', 'rel_path']
+Example: sample_id=RealVideo-RealAudio_Caucasian (European)_men_id00015_00014 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/Caucasian (European)/men/id00015/00014.mp4 | rel_path=RealVideo-RealAudio/Caucasian (European)/men/id00015/00014.mp4
+Example: sample_id=RealVideo-RealAudio_African_men_id00011_00010 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/African/men/id00011/00010.mp4 | rel_path=RealVideo-RealAudio/African/men/id00011/00010.mp4
+Example: sample_id=RealVideo-RealAudio_Asian (East)_women_id00007_00006 | video_path=data/FakeAVCeleb/RealVideo-RealAudio/Asian (East)/women/id00007/00006.mp4 | rel_path=RealVideo-RealAudio/Asian (East)/women/id00007/00006.mp4
+
+IDENTITY COUNTS (explicit column or idXXXXX inferred from paths)
+train: 14 unique identities
+val: 3 unique identities
+test: 3 unique identities
+train ∩ val: 0 overlapping identities
+train ∩ test: 0 overlapping identities
+val ∩ test: 0 overlapping identities
+
+JOINT LABEL / MODALITY LABEL COUNTS
+train.binary_label: {'0': 18, '1': 52}
+val.binary_label: {'0': 4, '1': 11}
+test.binary_label: {'0': 3, '1': 12}
+
+==============================================================================
+PREPARED FILE COUNTS
+data/processed/video_frames: 100 files
+  example: data/processed/video_frames/RealVideo-FakeAudio_African_women_id00006_00045.pt
+  example: data/processed/video_frames/RealVideo-FakeAudio_Asian (East)_women_id00007_00046.pt
+  example: data/processed/video_frames/RealVideo-FakeAudio_Asian (South)_women_id00008_00027.pt
+  example: data/processed/video_frames/FakeVideo-FakeAudio_Caucasian (American)_women_id00019_00078.pt
+  example: data/processed/video_frames/FakeVideo-RealAudio_Asian (South)_men_id00013_00072.pt
+data/processed/audio_wav: 100 files
+  example: data/processed/audio_wav/RealVideo-RealAudio_Asian (East)_men_id00002_00001.wav
+  example: data/processed/audio_wav/RealVideo-FakeAudio_Caucasian (American)_men_id00004_00043.wav
+  example: data/processed/audio_wav/FakeVideo-FakeAudio_African_women_id00016_00075.wav
+  example: data/processed/audio_wav/RealVideo-FakeAudio_Asian (South)_men_id00013_00032.wav
+  example: data/processed/audio_wav/FakeVideo-RealAudio_African_women_id00006_00065.wav
+data/features/video: 100 files
+  example: data/features/video/RealVideo-FakeAudio_African_women_id00006_00045.pt
+  example: data/features/video/RealVideo-FakeAudio_Asian (East)_women_id00007_00046.pt
+  example: data/features/video/RealVideo-FakeAudio_Asian (South)_women_id00008_00027.pt
+  example: data/features/video/FakeVideo-FakeAudio_Caucasian (American)_women_id00019_00078.pt
+  example: data/features/video/FakeVideo-RealAudio_Asian (South)_men_id00013_00072.pt
+data/features/audio: 100 files
+  example: data/features/audio/RealVideo-FakeAudio_African_women_id00006_00045.pt
+  example: data/features/audio/RealVideo-FakeAudio_Asian (East)_women_id00007_00046.pt
+  example: data/features/audio/RealVideo-FakeAudio_Asian (South)_women_id00008_00027.pt
+  example: data/features/audio/FakeVideo-FakeAudio_Caucasian (American)_women_id00019_00078.pt
+  example: data/features/audio/FakeVideo-RealAudio_Asian (South)_men_id00013_00072.pt
+
+==============================================================================
+RAW DATASET CATEGORY FILE COUNTS
+FakeVideo-FakeAudio: 10835 files total; 10835 recognized video files
+FakeVideo-RealAudio: 8456 files total; 8456 recognized video files
+RealVideo-FakeAudio: 525 files total; 525 recognized video files
+RealVideo-RealAudio: 1025 files total; 525 recognized video files
+
+AUDIT COMPLETE

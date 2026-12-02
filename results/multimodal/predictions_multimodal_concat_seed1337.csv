@@ -1,0 +1,3 @@
+sample_id,category,ground_truth,predicted_score,predicted_label
+RealVideo-RealAudio_Caucasian (American)_men_id00014_00013,RealVideo-RealAudio,0,0.488468,0
+RealVideo-FakeAudio_Caucasian (American)_men_id00014_00033,RealVideo-FakeAudio,1,0.628476,1

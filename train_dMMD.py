@@ -132,7 +132,7 @@ def main():
     model.eval()
     real_features = torch.stack(
         [train_dataset[i][0].mean(dim=0) if train_dataset[i][0].dim() == 2 else train_dataset[i][0]
-         for i in range(len(train_dataset)) if train_dataset.labels[i] == 0]
+         for i in range(len(train_dataset)) if train_dataset.samples[i][1] == 0]
     ).to(device)
     model.update_real_bank(real_features)
 
@@ -140,7 +140,7 @@ def main():
     val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
     all_scores, all_labels = [], []
     with torch.no_grad():
-        for feat, label in val_loader:
+        for feat, label, sample_id in val_loader:
             if feat.dim() == 3:
                 feat = feat.mean(dim=1)
             feat = feat.to(device)

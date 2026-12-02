@@ -1,0 +1,81 @@
+{
+    "overall": {
+        "auroc": 1.0,
+        "eer": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "threshold": 0.6629994511604309,
+        "confusion_matrix": [
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                1
+            ]
+        ]
+    },
+    "category_breakdown": {
+        "RealVideo-RealAudio": {
+            "mean_score": 0.4650692343711853,
+            "std_score": 0.0,
+            "detection_rate": 0.0,
+            "count": 1
+        },
+        "RealVideo-FakeAudio": {
+            "mean_score": 0.7329489588737488,
+            "std_score": 0.0,
+            "detection_rate": 1.0,
+            "count": 1
+        }
+    },
+    "fusion_type": "cross_attention",
+    "seed": 1337,
+    "desynchronization_analysis": {
+        "shift_-4": {
+            "shift_steps": -4,
+            "mean_anomaly_score": 0.6186281144618988,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_-2": {
+            "shift_steps": -2,
+            "mean_anomaly_score": 0.6032393276691437,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_-1": {
+            "shift_steps": -1,
+            "mean_anomaly_score": 0.5973995327949524,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_0": {
+            "shift_steps": 0,
+            "mean_anomaly_score": 0.599009096622467,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_1": {
+            "shift_steps": 1,
+            "mean_anomaly_score": 0.6011864244937897,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_2": {
+            "shift_steps": 2,
+            "mean_anomaly_score": 0.6053344011306763,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_4": {
+            "shift_steps": 4,
+            "mean_anomaly_score": 0.618617594242096,
+            "accuracy": 1.0,
+            "f1": 1.0
+        }
+    }
+}

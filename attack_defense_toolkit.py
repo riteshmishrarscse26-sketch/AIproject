@@ -1,15 +1,3 @@
-"""
-attack_defense_toolkit.py
-Starter code for EVALUATING and HARDENING your own audio-visual deepfake detector.
-Use it only on detectors you train yourself, to measure and improve robustness.
-
-Conventions (change if yours differ):
-  wav    : [B, L]  float in [-1, 1], 16 kHz
-  frames : [B, T, C, H, W] float in [0, 1]
-  label  : 1 = fake, 0 = real;  model(wav, frames) -> logits [B, 2]
-
-Run `python attack_defense_toolkit.py` for a self-test on a toy model.
-"""
 import random
 import torch
 import torch.nn as nn

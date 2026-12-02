@@ -1,16 +1,3 @@
 sample_id,category,ground_truth,predicted_score,predicted_label
-RealVideo-RealAudio_Caucasian (European)_men_id00015_00014,RealVideo-RealAudio,0,0.520723,0
-RealVideo-RealAudio_African_men_id00011_00010,RealVideo-RealAudio,0,0.551525,1
-RealVideo-RealAudio_Asian (East)_women_id00007_00006,RealVideo-RealAudio,0,0.515237,0
-FakeVideo-RealAudio_Caucasian (European)_men_id00015_00074,FakeVideo-RealAudio,1,0.483375,0
-FakeVideo-RealAudio_Caucasian (European)_men_id00015_00054,FakeVideo-RealAudio,1,0.516127,0
-FakeVideo-RealAudio_African_men_id00011_00050,FakeVideo-RealAudio,1,0.510131,0
-FakeVideo-RealAudio_African_men_id00011_00070,FakeVideo-RealAudio,1,0.529732,1
-FakeVideo-RealAudio_Asian (East)_women_id00007_00066,FakeVideo-RealAudio,1,0.573927,1
-RealVideo-FakeAudio_Caucasian (European)_men_id00015_00034,RealVideo-FakeAudio,1,0.552141,1
-RealVideo-FakeAudio_African_men_id00011_00030,RealVideo-FakeAudio,1,0.549341,1
-RealVideo-FakeAudio_Asian (East)_women_id00007_00026,RealVideo-FakeAudio,1,0.568411,1
-RealVideo-FakeAudio_Asian (East)_women_id00007_00046,RealVideo-FakeAudio,1,0.527115,1
-FakeVideo-FakeAudio_Caucasian (European)_men_id00015_00094,FakeVideo-FakeAudio,1,0.532227,1
-FakeVideo-FakeAudio_African_men_id00011_00090,FakeVideo-FakeAudio,1,0.552746,1
-FakeVideo-FakeAudio_Asian (East)_women_id00007_00086,FakeVideo-FakeAudio,1,0.559930,1
+RealVideo-RealAudio_Caucasian (American)_men_id00014_00013,RealVideo-RealAudio,0,0.453668,0
+RealVideo-FakeAudio_Caucasian (American)_men_id00014_00033,RealVideo-FakeAudio,1,0.732244,1

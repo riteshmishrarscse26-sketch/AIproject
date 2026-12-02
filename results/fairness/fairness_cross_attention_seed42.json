@@ -1,0 +1,40 @@
+{
+  "race": {
+    "groups": {
+      "Caucasian (American)": {
+        "n": 2,
+        "n_real": 1,
+        "n_fake": 1,
+        "accuracy": 1.0,
+        "positive_rate": 0.5,
+        "tpr": 1.0,
+        "fpr": 0.0
+      }
+    },
+    "skipped": 0,
+    "DPD": NaN,
+    "EOD": NaN,
+    "FPR_gap": NaN,
+    "EODds": NaN,
+    "WGA": 1.0
+  },
+  "gender": {
+    "groups": {
+      "men": {
+        "n": 2,
+        "n_real": 1,
+        "n_fake": 1,
+        "accuracy": 1.0,
+        "positive_rate": 0.5,
+        "tpr": 1.0,
+        "fpr": 0.0
+      }
+    },
+    "skipped": 0,
+    "DPD": NaN,
+    "EOD": NaN,
+    "FPR_gap": NaN,
+    "EODds": NaN,
+    "WGA": 1.0
+  }
+}

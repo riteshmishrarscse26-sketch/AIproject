@@ -54,11 +54,9 @@ def main():
     # 1. Datasets & Loaders
     train_dataset = AudioDataset(
         split="train",
-        generation_model=gen_model,
     )
     val_dataset = AudioDataset(
         split="val",
-        generation_model=gen_model,
     )
 
     paired_train = PairedAudioDataset(train_dataset)

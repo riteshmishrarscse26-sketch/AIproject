@@ -1,0 +1,81 @@
+{
+    "overall": {
+        "auroc": 1.0,
+        "eer": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "threshold": 0.6086471676826477,
+        "confusion_matrix": [
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                1
+            ]
+        ]
+    },
+    "category_breakdown": {
+        "RealVideo-RealAudio": {
+            "mean_score": 0.5457677841186523,
+            "std_score": 0.0,
+            "detection_rate": 0.0,
+            "count": 1
+        },
+        "RealVideo-FakeAudio": {
+            "mean_score": 0.70528644323349,
+            "std_score": 0.0,
+            "detection_rate": 1.0,
+            "count": 1
+        }
+    },
+    "fusion_type": "cross_attention",
+    "seed": 2024,
+    "desynchronization_analysis": {
+        "shift_-4": {
+            "shift_steps": -4,
+            "mean_anomaly_score": 0.6287188231945038,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_-2": {
+            "shift_steps": -2,
+            "mean_anomaly_score": 0.6355482935905457,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_-1": {
+            "shift_steps": -1,
+            "mean_anomaly_score": 0.6294299066066742,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_0": {
+            "shift_steps": 0,
+            "mean_anomaly_score": 0.6255271136760712,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_1": {
+            "shift_steps": 1,
+            "mean_anomaly_score": 0.6301669776439667,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_2": {
+            "shift_steps": 2,
+            "mean_anomaly_score": 0.6293614208698273,
+            "accuracy": 1.0,
+            "f1": 1.0
+        },
+        "shift_4": {
+            "shift_steps": 4,
+            "mean_anomaly_score": 0.6162627041339874,
+            "accuracy": 1.0,
+            "f1": 1.0
+        }
+    }
+}
